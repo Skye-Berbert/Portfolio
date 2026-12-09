@@ -1,89 +1,56 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Skye Berbert's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Skye Berbert
+Business Analytics Candidate
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:skye.bryton@gmail.com">skye.bryton@gmail.com</a>
+| (253) 569-7477
+| Puyallup, WA 98374
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Pursuing a degree in Business Analytics at Brigham Young University of Idaho, with an expected graduation in Winter 2027.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Workplace safety, material handling, organization, and communication with team members, supervisors, and vendors.
 
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Business analytics, data-informed decision-making, process improvement, and operational efficiency.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected Winter 2027`
+__Brigham Young University of Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+Business Analytics Candidate
 
-- Sizar
+`June 2020`
+__Emerald Ridge High School__, Puyallup, WA
 
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+High School Diploma
 
 
 ## Occupation
 
-`1600`
-__Royal Mint__, London
+`February 2024 - September 2025`
+__Deseret Industries__, Puyallup, WA
 
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
+- Dock Worker
+- Kept dock areas neat and free of debris to help prevent injuries and accidents.
+- Loaded and unloaded cargo using appropriate material-handling equipment.
+- Followed strict safety guidelines while operating forklifts, pallet jacks, and other material-handling equipment.
+- Communicated effectively with team members, supervisors, and vendors about issues arising during shifts.
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
